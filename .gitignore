@@ -1,0 +1,19 @@
+```gitignore
+# Environment & Secrets (important for API keys!)
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
